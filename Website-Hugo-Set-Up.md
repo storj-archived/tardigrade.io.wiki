@@ -14,6 +14,6 @@ Hugo provides its own webserver which builds and server the site. By default, hu
 
 - markdown for page is put into contents folder
 
-**- content folder must be created with a unique filename even if there is no intention to use markdown, or page will cause an error**
+- content folder must be created with a unique filename even if there is no intention to use markdown, or page will cause an error**
 
 **Tardigrade.io uses scss (located in “assest/scss”), and storj.io uses css (located in “static/css/style.css“)**
