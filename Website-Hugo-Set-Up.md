@@ -1,8 +1,8 @@
-Hugo provides its own webserver which builds and server the site. By default, hugo will also watch your files for any changes you make and automatically rebuild the site. It will then live reload any open browser page and push the latest content to them. To start the server on either site run in root:
+Hugo provides its own webserver which builds and server the site. By default, hugo will also watch your files for any changes you make and automatically rebuild the site. It will then live reload any open browser page and push the latest content to them. To start the server run in root:
 
 `hugo server -D`
  
-**Creating a new page on either site**
+**Creating a new page**
 
 - a new variable must be added under “permalinks” in “config/_default/config.toml”
 
@@ -15,5 +15,3 @@ Hugo provides its own webserver which builds and server the site. By default, hu
 - markdown for page is put into contents folder
 
 - content folder must be created with a unique filename even if there is no intention to use markdown, or page will cause an error**
-
-**Tardigrade.io uses scss (located in “assest/scss”), and storj.io uses css (located in “static/css/style.css“)**
